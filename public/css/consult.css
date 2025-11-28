@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root{
+    --bs-primary: #6D5BBA;
+    --bs-primary-rgb: 109, 91, 186;
+    --bs-secondary: #6c757d;
+    --bs-secondary-rgb: 108, 117, 125;
+    --bs-success: #10B981;
+    --bs-success-rgb: 16, 185, 129;
+    --bs-danger: #E53E3E;
+    --bs-danger-rgb: 229, 62, 62;
+    --bs-body-bg: #f8f9fc;
+    --bs-border-radius: 0.375rem;
+    --bs-border-radius-lg: 0.5rem;
+}
+
+/* Tipografía general */
+body{
+    font-family: 'Inter', 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: var(--bs-body-bg);
+}
+
+/* Estilos del panel  */
+.card{
+    border-radius: var(--bs-border-radius-lg);
+    border-width: 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Encabezado de la tabla */
+.table thead th{
+    background-color: #f1f3f8;
+    border-bottom-width: 2px;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 0.05em;
+    color: #5a657d;
+}
+
+/* Filas de la tabla con hover */
+.table-hover > tbody > tr{
+    transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.table-hover > tbody > tr:hover {
+    --bs-table-accent-bg: rgba(var(--bs-primary-rgb), 0.06);
+    transform: scale(1.01);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    z-index: 10;
+    position: relative;
+}
+
+/* Clase para la celda de "Descripción" */
+.table td.col-description{
+    min-width: 280px;
+    max-width: 400px;
+    white-space: normal; /* Permite que el texto se ajuste */
+    font-size: 0.95rem;
+    color: #495057;
+}
+
+/* Celda de botones de acción */
+.table td.text-end{
+    min-width: 240px; /* Espacio mínimo para los 2 botones. */
+}
+
+/* Botones. */
+.btn{
+    font-weight: 600;
+    padding: 0.5rem 1rem;
+    transition: all 0.2s ease-in-out;
+}
+
+.btn:hover{
+    transform: translateY(-2px);
+}
+
+/* Botón de crear. */
+.btn-primary{
+    --bs-btn-bg: var(--bs-primary);
+    --bs-btn-border-color: var(--bs-primary);
+    --bs-btn-hover-bg: #5a4a9c;
+    --bs-btn-hover-border-color: #5a4a9c;
+    --bs-btn-active-bg: #5a4a9c;
+    --bs-btn-active-border-color: #5a4a9c;
+    --bs-btn-focus-shadow-rgb: var(--bs-primary-rgb);
+}
+
+.btn-primary:hover{
+     box-shadow: 0 4px 10px rgba(var(--bs-primary-rgb), 0.2);
+}
+
+/* Botones  de actualizar y eliminar. */
+.btn-outline-primary{
+    --bs-btn-color: var(--bs-primary);
+    --bs-btn-border-color: var(--bs-primary);
+    --bs-btn-hover-bg: var(--bs-primary);
+    --bs-btn-hover-border-color: var(--bs-primary);
+    --bs-btn-focus-shadow-rgb: var(--bs-primary-rgb);
+}
+
+.btn-outline-danger{
+    --bs-btn-color: var(--bs-danger);
+    --bs-btn-border-color: var(--bs-danger);
+    --bs-btn-hover-bg: var(--bs-danger);
+    --bs-btn-hover-border-color: var(--bs-danger);
+    --bs-btn-focus-shadow-rgb: var(--bs-danger-rgb);
+}
+
+.btn-outline-primary:hover,
+.btn-outline-danger:hover{
+    color: #fff !important;/* Asguro el texto blanco en hover */
+    box-shadow: none;
+}
+
+/* Botón de regresar */
+.btn-secondary{
+    --bs-btn-bg: #fff;
+    --bs-btn-border-color: #ced4da;
+    --bs-btn-color: #495057;
+    --bs-btn-hover-bg: #f8f9fa;
+    --bs-btn-hover-border-color: #ced4da;
+    --bs-btn-hover-color: #343a40;
+}
+
+.btn-secondary:hover{
+    box-shadow: 0 4px 10px rgba(var(--bs-secondary-rgb), 0.1);
+}
+
+/* Alertas de feedback */
+.alert{
+    border-width: 0;
+    border-left-width: 5px;
+    border-radius: var(--bs-border-radius);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.alert-success{
+    border-left-color: var(--bs-success);
+}
+
+.alert-danger{
+    border-left-color: var(--bs-danger);
+}
+
+/* Formulario de búsqueda */
+.input-group .form-control:focus {
+    border-color: var(--bs-primary);
+    box-shadow: 0 0 0 0.25rem rgba(var(--bs-primary-rgb), 0.25);
+    z-index: 5; /* Asegura que el foco se vea sobre el botón */
+}
+
+.input-group .btn{
+    z-index: 1; /* Evita que el botón se superponga raro */
+}
+
+/* Ajuste de Iconos (Font Awesome) */
+.btn .fas,
+.btn .fa-solid,
+.alert .fas {
+    vertical-align: -0.125em;
+    margin-right: 0.25em;
+}

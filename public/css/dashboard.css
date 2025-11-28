@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+    --bs-primary: #6D5BBA; /* Púrpura Mindfulness */
+    --bs-primary-rgb: 109, 91, 186;
+    --bs-success: #10B981; /* Verde */
+    --bs-success-rgb: 16, 185, 129;
+    --bs-body-bg: #f8f9fc;
+    --bs-border-radius-lg: 0.5rem;
+}
+
+body {
+    font-family: 'Inter', 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+    background-color: var(--bs-body-bg);
+}
+
+/* Tarjeta de navegación del dashboard. */
+.dashboard-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: #fff;
+    border: 0;
+    border-radius: var(--bs-border-radius-lg);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    padding: 2rem;
+    height: 100%;
+    text-decoration: none;
+    color: #344054;
+    transition: all 0.3s ease;
+}
+
+.dashboard-card:hover{
+    transform: translateY(-5px); /* Efecto de "levantar". */
+    box-shadow: 0 8px 20px rgba(var(--bs-primary-rgb), 0.15);
+    color: var(--bs-primary);
+}
+
+.dashboard-card .card-icon{
+    font-size: 2.5rem; /* Icono grande */
+    margin-bottom: 1rem;
+    color: var(--bs-primary);
+    transition: color 0.3s ease;
+}
+
+.dashboard-card .card-title{
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+.dashboard-card .card-text{
+    font-size: 0.9rem;
+    color: #6c757d;
+}
+
+.alert{
+    border-width: 0;
+    border-left-width: 5px;
+    border-radius: var(--bs-border-radius-lg);
+}
+
+.alert-success{
+    border-left-color: var(--bs-success);
+}
+
+.data-card{
+    background-color: #fff;
+    border-radius: var(--bs-border-radius-lg);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    padding: 1.5rem;
+}
